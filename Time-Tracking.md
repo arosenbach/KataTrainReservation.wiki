@@ -1,2 +1,2 @@
 * session 2: 20mn
-* session 3 05/03: (-15mn)
+* session 3 05/03: 1h20mn
