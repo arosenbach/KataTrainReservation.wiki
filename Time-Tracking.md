@@ -11,3 +11,4 @@
      *    ede985f move logic into Train to find the available Seats
      *    d9a9d40 moved Threshold logic into Train
 * session 7 23/04: 1h30
+* session 8 07/05: 1h split package -> hexa : END!
